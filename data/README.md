@@ -1,0 +1,1 @@
+Download a licensed PlantVillage or comparable plant-leaf image dataset and extract it under `data/plantvillage/`, with one directory per class. Images are intentionally excluded from Git. Record the dataset source and license in your project notes.
